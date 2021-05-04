@@ -1,6 +1,6 @@
 Welcome to the friday-drinks-capstone wiki!
 
-## [MVPs List](https://github.com/a2thelee/friday-drinks/wiki/MPV-Features)
+## [MVPs List](https://github.com/a2thelee/friday-drinks-capstone/wiki/MVP-Features)
 check out Friday Drinks' MVP features!
 
 ## [Schema](https://app.quickdatabasediagrams.com/#/d/Onsepv)
